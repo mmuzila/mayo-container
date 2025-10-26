@@ -1,0 +1,1 @@
+podman create --replace -it --name mayo -it -eDISPLAY  --userns keep-id:uid=1234,gid=1234  -v /tmp/.X11-unix:/tmp/.X11-unix:ro -v $XAUTHORITY:$XAUTHORITY:ro -v ~/:/home/nonroot --device=/dev/dri/ mayo
